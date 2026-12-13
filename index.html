@@ -75,7 +75,9 @@ footer{color:var(--muted);font-size:13px}
 .tile .s{font-size:13px;color:var(--muted)}
 .rows{display:grid;gap:8px;list-style:none;margin:0;padding:0}
 .row{width:100%;display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;color:var(--fg);cursor:pointer;font:inherit}
-.row .num{font:700 13px var(--body);color:var(--accent);min-width:44px}
+.row .num{font:700 13px var(--body);color:var(--accent);min-width:58px}
+.grp{font:700 18px var(--body);margin:22px 0 4px}.grp:first-child{margin-top:4px}.grp small{font-weight:400;font-size:13px;color:var(--muted)}.lang-ta .grp{font-family:var(--ta)}
+.grpnote{margin:2px 0 8px;font-size:13px;color:var(--muted)}
 .row .t{font-weight:600;min-width:0}
 .lang-ta .row .t{font-family:var(--ta)}
 .row .cnt{font-size:13px;color:var(--muted);white-space:nowrap}
@@ -127,7 +129,7 @@ const UNITS={
  P:[['01','Measurement','அளவீடு'],['02','Mechanics','பொறியியல்'],['03','Oscillations and Waves','அலைவுகளும் அலைகளும்'],['04','Thermal Physics','வெப்பப் பௌதிகவியல்'],['05','Gravitational Field','ஈர்ப்புப் புலம்'],['06','Electrostatic Field','நிலைமின் புலம்'],['07','Magnetic Field','காந்தப் புலம்'],['08','Current Electricity','ஓட்ட மின்னியல்'],['09','Electronics','இலத்திரனியல்'],['10','Mechanical Properties of Matter','சடப்பொருளின் பொறிமுறை இயல்புகள்'],['11','Matter and Radiation','சடப்பொருளும் கதிர்ப்பும்']],
  C:[['01','Atomic Structure','அணுக் கட்டமைப்பு'],['02','Structure and Bonding','கட்டமைப்பும் பிணைப்பும்'],['03','Chemical Calculations','இரசாயனக் கணிப்புகள்'],['04','Gaseous State of Matter','சடப்பொருளின் வாயு நிலை'],['05','Energetics','சக்தியியல்'],['06','Chemistry of s, p and d Block Elements','s, p, d தொகுதி மூலகங்களின் இரசாயனம்'],['07','Basic Concepts of Organic Chemistry','சேதன இரசாயனத்தின் அடிப்படை எண்ணக்கருக்கள்'],['08','Hydrocarbons and Halohydrocarbons','ஐதரோகாபன்களும் அலோஐதரோகாபன்களும்'],['09','Oxygen-containing Organic Compounds','ஒட்சிசன் கொண்ட சேதனச் சேர்வைகள்'],['10','Nitrogen-containing Organic Compounds','நைதரசன் கொண்ட சேதனச் சேர்வைகள்'],['11','Chemical Kinetics','இரசாயன இயக்கவியல்'],['12','Equilibrium','சமநிலை'],['13','Electrochemistry','மின்னிரசாயனம்'],['14','Industrial Chemistry and Environmental Pollution','கைத்தொழில் இரசாயனமும் சூழல் மாசடைதலும்']],
  B:[['01','Introduction to Biology','உயிரியல் அறிமுகம்'],['02','Chemical and Cellular Basis of Life','உயிரின் இரசாயன, கல அடிப்படை'],['03','Evolution and Diversity of Organisms','அங்கிகளின் கூர்ப்பும் பல்வகைமையும்'],['04','Plant Form and Function','தாவர வடிவமும் தொழிலும்'],['05','Animal Form and Function','விலங்கு வடிவமும் தொழிலும்'],['06','Genetics','பிறப்புரிமையியல்'],['07','Molecular Biology and Recombinant DNA Technology','மூலக்கூற்று உயிரியலும் மீளிணைந்த DNA தொழில்நுட்பமும்'],['08','Environmental Biology','சூழல் உயிரியல்'],['09','Microbiology','நுண்ணுயிரியல்'],['10','Applied Biology','பிரயோக உயிரியல்']],
- M:[['B-1','Bridging: Algebra','இணைப்பு: அட்சரகணிதம்'],['B-2','Bridging: Geometry','இணைப்பு: கேத்திரகணிதம்'],['I-1','Real Numbers','மெய்யெண்கள்'],['I-2','Functions','சார்புகள்'],['I-8','Angular Measure','கோண அளவீடு'],['I-17','Cartesian Coordinates','தெக்காட்டின் ஆள்கூறுகள்'],['I-9','Trigonometric Functions','திரிகோணகணிதச் சார்புகள்'],['I-11','Sine Rule and Cosine Rule','சைன் விதியும் கோசைன் விதியும்'],['I-4','Polynomials','பல்லுறுப்பிகள்'],['I-10','Trigonometric Identities','திரிகோணகணித சர்வசமன்பாடுகள்'],['I-5','Partial Fractions','பகுதிப் பின்னங்கள்'],['I-6','Indices and Logarithms','சுட்டிகளும் மடக்கைகளும்'],['I-7','Inequalities','சமனிலிகள்'],['II-1','Vectors','காவிகள்'],['II-2','Forces on a Particle','துணிக்கை மீதான விசைகள்'],['I-3','Quadratic Functions','இருபடிச் சார்புகள்'],['I-12','Inverse Trigonometric Functions','நேர்மாறு திரிகோணகணிதச் சார்புகள்'],['I-13','Limits','எல்லைகள்'],['II-3','Motion in a Plane','தளத்தில் இயக்கம்'],['I-14','Differentiation','வகையிடல்'],['I-15','Applications of Derivatives','பெறுதிகளின் பிரயோகங்கள்'],['I-18','Straight Line','நேர்கோடு'],['I-16','Integration','தொகையிடல்'],['I-26','Equation of a Circle','வட்டத்தின் சமன்பாடு'],['I-27','Properties of Circles','வட்டங்களின் இயல்புகள்'],['I-24','Permutations and Combinations','வரிசைமாற்றங்களும் சேர்மானங்களும்'],['I-19','Mathematical Induction','கணிதத் தொகுத்தறிவு'],['I-20','Finite Series','முடிவுள்ள தொடர்கள்'],['I-21','Infinite Series','முடிவில் தொடர்கள்'],['II-4','Probability','நிகழ்தகவு'],['I-22','Binomial Expansion','ஈருறுப்பு விரிவு'],['I-23','Complex Numbers','சிக்கலெண்கள்'],['I-25','Matrices','தாயங்கள்'],['II-5','Statistics','புள்ளிவிபரவியல்']],
+ M:[['B-1','Review of Basic Algebra','அடிப்படை அட்சரகணித மீட்டல்'],['B-2','Plane Geometry','தளக் கேத்திரகணிதம்'],['I-1','The Real Number System','மெய்யெண் தொகுதி'],['I-2','Functions of a Single Variable','தனி மாறிச் சார்புகள்'],['I-3','Quadratic Functions','இருபடிச் சார்புகள்'],['I-4','Polynomial Functions','பல்லுறுப்பிச் சார்புகள்'],['I-5','Rational Functions and Partial Fractions','விகிதமுறு சார்புகளும் பகுதிப் பின்னங்களும்'],['I-6','Index Laws and Logarithm Laws','சுட்டி விதிகளும் மடக்கை விதிகளும்'],['I-7','Inequalities of Real Numbers','மெய்யெண் சமனிலிகள்'],['I-8','Angular Measure','கோண அளவீடு'],['I-9','Trigonometric Functions','திரிகோணகணிதச் சார்புகள்'],['I-10','Trigonometric Identities','திரிகோணகணித சர்வசமன்பாடுகள்'],['I-11','Sine Rule and Cosine Rule','சைன் விதியும் கோசைன் விதியும்'],['I-12','Inverse Trigonometric Functions','நேர்மாறு திரிகோணகணிதச் சார்புகள்'],['I-13','Limits of Functions','சார்புகளின் எல்லைகள்'],['I-14','Differentiation','வகையிடல்'],['I-15','Behaviour of Functions using Derivatives','பெறுதிகளைப் பயன்படுத்திச் சார்புகளின் நடத்தை'],['I-16','Integration','தொகையிடல்'],['I-17','Rectangular Cartesian Coordinates','செவ்வக தெக்காட்டின் ஆள்கூறுகள்'],['I-18','The Straight Line','நேர்கோடு'],['I-19','Mathematical Induction','கணிதத் தொகுத்தறிவு'],['I-20','Finite Series','முடிவுள்ள தொடர்கள்'],['I-21','Infinite Series','முடிவில் தொடர்கள்'],['I-22','Binomial Expansion (Positive Integral Index)','ஈருறுப்பு விரிவு (நேர் நிறைவெண் சுட்டி)'],['I-23','Complex Numbers','சிக்கலெண்கள்'],['I-24','Permutations and Combinations','வரிசைமாற்றங்களும் சேர்மானங்களும்'],['I-25','Matrices','தாயங்கள்'],['I-26','Cartesian Equation of a Circle','வட்டத்தின் தெக்காட்டின் சமன்பாடு'],['I-27','Properties of Circles','வட்டங்களின் இயல்புகள்'],['II-1','Vectors','காவிகள்'],['II-2','Systems of Coplanar Forces','ஒருதள விசைத் தொகுதிகள்'],['II-3','Newtonian Motion in a Plane','தளத்தில் நியூட்டனின் இயக்கம்'],['II-4','Probability','நிகழ்தகவு'],['II-5','Statistics','புள்ளிவிபரவியல்']]
 };
 const NOTES=[
  ['P001','01','What is Physics and the Scientific Method','பௌதிகவியல் அறிமுகமும் விஞ்ஞான முறையும்'],
@@ -156,14 +158,19 @@ let lang='en';
 try{const s=localStorage.getItem('cm-lang');if(s==='en'||s==='ta')lang=s}catch(e){}
 const $=id=>document.getElementById(id);
 const img=(n,p)=>`img/${n.code.toLowerCase()}-${lang}-${p}.jpg`;
-const T={en:{home:'All subjects',s1:'Choose a subject',s2:'Choose a unit',s3:'Choose a lesson',unit:'Unit',notes:'notes',note:'note',soon:'coming soon',lesson:'Lesson',page:'page',pages:'pages',back:'← Back',prev:'← Previous lesson',next:'Next lesson →',dl:'⬇ Download PDF'},
- ta:{home:'எல்லாப் பாடங்களும்',s1:'பாடத்தைத் தெரிவுசெய்க',s2:'அலகைத் தெரிவுசெய்க',s3:'பாடப்பகுதியைத் தெரிவுசெய்க',unit:'அலகு',notes:'குறிப்புகள்',note:'குறிப்பு',soon:'விரைவில்',lesson:'பாடம்',page:'பக்கம்',pages:'பக்கங்கள்',back:'← பின்செல்',prev:'← முந்தைய பாடம்',next:'அடுத்த பாடம் →',dl:'⬇ PDF பதிவிறக்கு'}};
+const T={en:{basic:'Basic',bridge:'Basic course (for beginners of Combined Maths)',home:'All subjects',s1:'Choose a subject',s2:'Choose a unit',s3:'Choose a lesson',unit:'Unit',notes:'notes',note:'note',soon:'coming soon',lesson:'Lesson',page:'page',pages:'pages',back:'← Back',prev:'← Previous lesson',next:'Next lesson →',dl:'⬇ Download PDF'},
+ ta:{basic:'அடிப்படை',bridge:'அடிப்படைப் பாடநெறி (இணைந்த கணிதம் தொடங்குவோருக்கு)',home:'எல்லாப் பாடங்களும்',s1:'பாடத்தைத் தெரிவுசெய்க',s2:'அலகைத் தெரிவுசெய்க',s3:'பாடப்பகுதியைத் தெரிவுசெய்க',unit:'அலகு',notes:'குறிப்புகள்',note:'குறிப்பு',soon:'விரைவில்',lesson:'பாடம்',page:'பக்கம்',pages:'பக்கங்கள்',back:'← பின்செல்',prev:'← முந்தைய பாடம்',next:'அடுத்த பாடம் →',dl:'⬇ PDF பதிவிறக்கு'}};
 const t=k=>T[lang][k];
 const uOrder=(k,u)=>UNITS[k].findIndex(x=>x[0]===u);
 // notes of one subject in syllabus order: unit order, then lesson code
 const subjNotes=k=>NOTES.filter(n=>n.subj===k).sort((a,b)=>uOrder(k,a.unit)-uOrder(k,b.unit)||a.code.localeCompare(b.code));
 const unitNotes=(k,u)=>subjNotes(k).filter(n=>n.unit===u);
-const uLabel=(k,u)=>k==='M'?u:t('unit')+' '+u;
+const MGRP=[{en:'Pure Maths',ta:'தூய கணிதம்',sub:{en:'Combined Mathematics I',ta:'இணைந்த கணிதம் I'},has:u=>!u.startsWith('II-')},
+ {en:'Applied Maths',ta:'பிரயோக கணிதம்',sub:{en:'Combined Mathematics II',ta:'இணைந்த கணிதம் II'},has:u=>u.startsWith('II-')}];
+const mGrp=u=>MGRP.find(g=>g.has(u));
+const uNum=u=>u.split('-')[1];
+// M: row label 'Basic 1' / 'Unit 5'; full label adds Pure/Applied
+const uLabel=(k,u,full)=>{if(k!=='M')return t('unit')+' '+u;const l=(u[0]==='B'?t('basic'):t('unit'))+' '+uNum(u);return full?mGrp(u)[lang]+' · '+l:l};
 const uName=(k,u)=>{const x=UNITS[k].find(x=>x[0]===u);return lang==='en'?x[1]:x[2]};
 const cnt=n=>n+' '+(n===1?t('note'):t('notes'));
 const go=h=>{location.hash=h};
@@ -186,16 +193,20 @@ function renderList(k,u){
     C.appendChild(w);return}
   if(!u){ // step 2: units in syllabus order
     crumbs($('crumbs'),[[t('home'),''],[SUBJ[k][lang],null]]);stepTitle(2,t('s2'));
-    const ul=document.createElement('ul');ul.className='rows';
-    UNITS[k].forEach(([code])=>{const n=unitNotes(k,code).length;const li=document.createElement('li');
+    let ul;const mk=()=>{ul=document.createElement('ul');ul.className='rows';C.appendChild(ul)};
+    if(k!=='M')mk();let g0=null;
+    UNITS[k].forEach(([code])=>{
+      if(k==='M'&&mGrp(code)!==g0){g0=mGrp(code);const h=document.createElement('h3');h.className='grp';
+        h.innerHTML='<span></span> <small></small>';h.firstChild.textContent=g0[lang];h.lastChild.textContent=g0.sub[lang];C.appendChild(h);mk()}
+      if(k==='M'&&code==='B-1'){const p=document.createElement('p');p.className='grpnote';p.textContent=t('bridge');C.insertBefore(p,ul)}const n=unitNotes(k,code).length;const li=document.createElement('li');
       const b=document.createElement('button');b.className='row';b.disabled=!n;
       b.innerHTML='<span class="num"></span><span class="t"></span><span class="cnt"></span>';
       b.querySelector('.num').textContent=uLabel(k,code);b.querySelector('.t').textContent=uName(k,code);
       b.querySelector('.cnt').textContent=n?cnt(n):t('soon');
       b.onclick=()=>go(k.toLowerCase()+'/'+code.toLowerCase());li.appendChild(b);ul.appendChild(li)});
-    C.appendChild(ul);return}
+    return}
   // step 3: lessons in order
-  crumbs($('crumbs'),[[t('home'),''],[SUBJ[k][lang],k.toLowerCase()],[uLabel(k,u)+' · '+uName(k,u),null]]);stepTitle(3,t('s3'));
+  crumbs($('crumbs'),[[t('home'),''],[SUBJ[k][lang],k.toLowerCase()],[uLabel(k,u,1)+' · '+uName(k,u),null]]);stepTitle(3,t('s3'));
   const ul=document.createElement('ul');ul.className='rows';
   unitNotes(k,u).forEach((n,i)=>{const li=document.createElement('li');const b=document.createElement('button');b.className='row';
     b.innerHTML='<span class="num"></span><span class="t"></span><span class="cnt"></span>';
@@ -218,8 +229,8 @@ function show(){
   document.body.classList.toggle('lang-ta',lang==='ta');
   $('list').hidden=true;$('view').hidden=false;
   const k=n.subj,uh=k.toLowerCase()+'/'+n.unit.toLowerCase();
-  crumbs($('vcrumbs'),[[t('home'),''],[SUBJ[k][lang],k.toLowerCase()],[uLabel(k,n.unit),uh],[n.code,null]]);
-  $('vcode').textContent=n.code+' · '+SUBJ[k][lang]+' · '+uLabel(k,n.unit);
+  crumbs($('vcrumbs'),[[t('home'),''],[SUBJ[k][lang],k.toLowerCase()],[uLabel(k,n.unit,1),uh],[n.code,null]]);
+  $('vcode').textContent=n.code+' · '+SUBJ[k][lang]+' · '+uLabel(k,n.unit,1);
   $('vtitle').textContent=n[lang];
   $('tip').textContent=TIP[lang];
   const d=$('dl');d.href=`pdf/${n.code}-short-note-${lang}.pdf`;d.setAttribute('download',`${n.code} ${n[lang]} - The Curious Minute.pdf`);d.textContent=t('dl');

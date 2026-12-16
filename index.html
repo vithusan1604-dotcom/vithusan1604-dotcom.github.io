@@ -153,6 +153,10 @@ const NOTES=[
   ['C005','01','The Four Quantum Numbers','நான்கு சக்திச்சொட்டு எண்கள்',1],
   ['B005','02','Carbohydrates','காபோவைதரேற்றுகள்',1],
   ['M005','B-1','Rules of Indices','சுட்டி விதிகள்',1],
+  ['P006','01','Micrometer Screw Gauge','மைக்ரோமீற்றர் திருகுக் கணிச்சி',1],
+  ['C004B','01','The Hydrogen Spectrum (Part 2)','ஐதரசன் நிறமாலை (பகுதி 2)',1],
+  ['B004B','02','Water: Heat, Ice and Cohesion (Part 2)','நீர்: வெப்பம், பனிக்கட்டி, ஒட்டற்பண்பு (பகுதி 2)',1],
+  ['M004B','B-1','Simultaneous Linear Equations (Part 2)','ஒருங்கமை நேர்கோட்டுச் சமன்பாடுகள் (பகுதி 2)',1],
 ].map(([code,unit,en,ta,pages])=>({code,unit,en,ta,subj:code[0],pages:pages||2}));
 const TIP={en:'Tap "Download PDF" to save this note on your phone or computer. You can also press and hold a page to save it as a picture.',ta:'இக்குறிப்பைச் சேமிக்க "PDF பதிவிறக்கு" அழுத்துங்கள். பக்கத்தை நீண்ட நேரம் அழுத்தி படமாகவும் சேமிக்கலாம்.'};
 let lang='en';
@@ -223,7 +227,7 @@ function renderList(k,u){
 function findUnit(k,u){return UNITS[k]&&UNITS[k].find(x=>x[0].toLowerCase()===u)}
 function show(){
   const h=decodeURIComponent(location.hash.slice(1));
-  const m=/^([pcbm]\d{3})-(en|ta)$/.exec(h);
+  const m=/^([pcbm]\d{3}b?)-(en|ta)$/.exec(h);
   const n=m&&NOTES.find(x=>x.code.toLowerCase()===m[1]);
   if(!n){
     $('view').hidden=true;$('list').hidden=false;

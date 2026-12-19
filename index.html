@@ -156,6 +156,7 @@ const NOTES=[
   ['P006','01','Micrometer Screw Gauge','நுண்மானித் திருகுக் கணிச்சி',1],
   ['C004B','01','The Hydrogen Spectrum (Part 2)','ஐதரசன் நிறமாலை (பகுதி 2)',1],
   ['C004C','01','Bohr Model, Orbitals and Ionization Trends (Part 3)','போர் மாதிரி, ஒபிற்றல்கள், அயனாக்கல் போக்குகள் (பகுதி 3)',1],
+  ['C004D','01','Photon Energy and Second Ionization Energy (Part 4)','போட்டோன் சக்தியும் இரண்டாம் அயனாக்கற் சக்தியும் (பகுதி 4)',1],
   ['B004B','02','Water: Heat, Ice and Cohesion (Part 2)','நீர்: வெப்பம், பனிக்கட்டி, ஒட்டற்பண்பு (பகுதி 2)',1],
   ['M004B','B-1','Simultaneous Linear Equations (Part 2)','ஒருங்கமை நேர்கோட்டுச் சமன்பாடுகள் (பகுதி 2)',1],
   ['M004C','B-1','One Linear + One Quadratic Equation (Part 3)','ஒரு நேர்கோட்டு + ஒரு இருபடிச் சமன்பாடு (பகுதி 3)',1],
@@ -231,7 +232,7 @@ function renderList(k,u){
 function findUnit(k,u){return UNITS[k]&&UNITS[k].find(x=>x[0].toLowerCase()===u)}
 function show(){
   const h=decodeURIComponent(location.hash.slice(1));
-  const m=/^([pcbm]\d{3}[bc]?)-(en|ta)$/.exec(h);
+  const m=/^([pcbm]\d{3}[bcd]?)-(en|ta)$/.exec(h);
   const n=m&&NOTES.find(x=>x.code.toLowerCase()===m[1]);
   if(!n){
     $('view').hidden=true;$('list').hidden=false;
